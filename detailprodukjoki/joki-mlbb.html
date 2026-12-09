@@ -371,99 +371,118 @@
             </div>
 
 
-            <!-- RIGHT SUMMARY -->
-            <div class="col-lg-4">
+           
+<!-- FLOATING CHECKOUT -->
+<div class="floating-checkout">
 
-                <div class="sidebar-sticky">
+    <div class="floating-total">
+        <span>Total Pembayaran</span>
+        <strong id="totalPrice">Rp15.000</strong>
+    </div>
 
-                    <div class="checkout-card">
+    <button type="button" class="btn-checkout"
+        data-bs-toggle="modal"
+        data-bs-target="#checkoutModal">
 
-                        <div class="card-heading">
+        Lanjutkan
+        <i class="bi bi-arrow-right ms-1"></i>
 
-                            <div class="step-number">
-                                <i class="bi bi-receipt"></i>
-                            </div>
+    </button>
 
-                            <div>
-                                <h6>Ringkasan Pesanan</h6>
-                                <p>Periksa pesanan sebelum melanjutkan.</p>
-                            </div>
+</div>
 
-                        </div>
 
-                        <div class="summary-row">
-                            <span>Produk</span>
-                            <strong id="summaryProduct">Paket 5 Bintang</strong>
-                        </div>
+<!-- CHECKOUT MODAL -->
+<div class="modal fade" id="checkoutModal" tabindex="-1"
+    aria-labelledby="checkoutModalLabel" aria-hidden="true">
 
-                        <div class="summary-row">
-                            <span>Subtotal</span>
-                            <strong id="subtotal">Rp15.000</strong>
-                        </div>
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
 
-                        <div class="summary-row">
-                            <span>Diskon Promo</span>
-                            <strong class="text-success" id="discount">Rp0</strong>
-                        </div>
+        <div class="modal-content checkout-modal">
 
-                        <div class="summary-row">
-                            <span>Biaya Admin</span>
-                            <strong id="adminFee">Rp0</strong>
-                        </div>
+            <div class="modal-header border-0">
 
-                        <div class="summary-total">
+                <div>
+                    <h5 class="modal-title fw-bold" id="checkoutModalLabel">
+                        Rincian Pesanan
+                    </h5>
 
-                            <div class="summary-row mb-1">
-                                <strong>Total Pembayaran</strong>
-                            </div>
+                    <p class="text-secondary mb-0 small">
+                        Periksa kembali pesananmu.
+                    </p>
+                </div>
 
-                            <strong id="totalPrice">Rp15.000</strong>
+                <button type="button" class="btn-close btn-close-white"
+                    data-bs-dismiss="modal"></button>
 
-                        </div>
+            </div>
 
-                        <button class="btn-checkout" id="checkoutButton">
-                            Lanjutkan Pembayaran
-                            <i class="bi bi-arrow-right ms-1"></i>
-                        </button>
+            <div class="modal-body">
 
-                        <div class="secure-note">
-                            <i class="bi bi-shield-check me-1"></i>
-                            Periksa kembali data pesananmu.
-                        </div>
-
+                <div class="modal-product">
+                    <div class="modal-product-icon">
+                        <i class="bi bi-controller"></i>
                     </div>
 
-                    <div class="checkout-card">
+                    <div>
+                        <small>Produk yang dipilih</small>
+                        <strong id="modalProduct">Paket 5 Bintang</strong>
+                    </div>
+                </div>
 
-                        <div class="d-flex gap-3 align-items-center">
+                <div class="modal-price-list">
 
-                            <div class="contact-icon">
-                                <i class="bi bi-headset"></i>
-                            </div>
+                    <div class="modal-price-row">
+                        <span>Subtotal</span>
+                        <strong id="modalSubtotal">Rp15.000</strong>
+                    </div>
 
-                            <div>
-                                <h6 class="fw-bold mb-1" style="font-size:13px">
-                                    Butuh Bantuan?
-                                </h6>
+                    <div class="modal-price-row">
+                        <span>Diskon Promo</span>
+                        <strong class="text-success" id="modalDiscount">Rp0</strong>
+                    </div>
 
-                                <p class="mb-0 text-secondary" style="font-size:11px">
-                                    Hubungi admin jika mengalami kendala.
-                                </p>
-                            </div>
-
-                        </div>
-
-                        <a href="https://wa.me/628XXXXXXXXXX" class="btn btn-outline-success w-100 mt-3"
-                            style="font-size:13px;font-weight:700">
-                            <i class="bi bi-whatsapp me-1"></i>
-                            Hubungi Admin
-                        </a>
-
+                    <div class="modal-price-row">
+                        <span>Biaya Admin</span>
+                        <strong id="modalAdminFee">Rp0</strong>
                     </div>
 
                 </div>
 
+                <div class="modal-grand-total">
+                    <span>Total Pembayaran</span>
+                    <strong id="modalTotalPrice">Rp15.000</strong>
+                </div>
+
+                <div class="modal-secure-note">
+                    <i class="bi bi-shield-check"></i>
+                    Pastikan data pesanan sudah benar sebelum melanjutkan.
+                </div>
+
             </div>
+
+            <div class="modal-footer border-0">
+
+                <button type="button" class="btn-modal-cancel"
+                    data-bs-dismiss="modal">
+                    Kembali
+                </button>
+
+                <button type="button" class="btn-modal-confirm"
+                    id="checkoutConfirmButton">
+
+                    Lanjutkan Pembayaran
+                    <i class="bi bi-arrow-right ms-1"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
 
         </div>
     </section>
@@ -834,43 +853,45 @@
 
         }
 
+        
+// =================================
+// SINKRONISASI CHECKOUT MODAL
+// =================================
 
-        // ==============================
-        // DARK MODE
-        // ==============================
+document.addEventListener("DOMContentLoaded", function () {
 
-        const themeToggle = document.getElementById('themeToggle');
+    const checkoutModal = document.getElementById("checkoutModal");
 
-        const themeIcon = document.getElementById('themeIcon');
+    if (!checkoutModal) return;
 
-        function setTheme(theme) {
+    const syncCheckoutDetails = () => {
 
-            document.body.classList.toggle(
-                'dark-mode',
-                theme === 'dark'
-            );
+        const fields = [
+            ["summaryProduct", "modalProduct"],
+            ["subtotal", "modalSubtotal"],
+            ["discount", "modalDiscount"],
+            ["adminFee", "modalAdminFee"],
+            ["totalPrice", "modalTotalPrice"]
+        ];
 
-            themeIcon.className = theme === 'dark'
-                ? 'bi bi-sun-fill'
-                : 'bi bi-moon-stars-fill';
+        fields.forEach(([sourceId, targetId]) => {
 
-            localStorage.setItem('digistore-theme', theme);
+            const source = document.getElementById(sourceId);
+            const target = document.getElementById(targetId);
 
-        }
-
-        setTheme(localStorage.getItem('digistore-theme') || 'light');
-
-        themeToggle.addEventListener('click', function () {
-
-            const dark = document.body.classList.contains('dark-mode');
-
-            setTheme(dark ? 'light' : 'dark');
+            if (source && target) {
+                target.textContent = source.textContent;
+            }
 
         });
 
+    };
 
-        // INITIALIZE
-        updateSummary();
+    // Sinkronisasi ketika modal dibukaF
+    checkoutModal.addEventListener("show.bs.modal", syncCheckoutDetails);
+
+});
+
 
     </script>
 
