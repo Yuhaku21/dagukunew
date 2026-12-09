@@ -61,45 +61,579 @@
             color: white;
         }
 
-        /* HERO */
-        .hero {
-            padding: 75px 0 55px;
-        }
+        
+/* ==========================================
+   HERO SECTION - DAGUKU
+========================================== */
 
-        .hero-label {
-            display: inline-block;
-            background: var(--primary-light);
-            color: var(--primary-dark);
-            padding: 9px 15px;
-            border-radius: 30px;
-            font-size: 12px;
-            font-weight: 700;
-            margin-bottom: 20px;
-        }
+.hero-section {
+    position: relative;
+    width: 100%;
+    margin: 25px auto 35px;
+    padding: 0;
+}
 
-        .hero h1 {
-            font-size: clamp(35px, 5vw, 52px);
-            font-weight: 800;
-            line-height: 1.2;
-            letter-spacing: -2px;
-        }
+.hero-section .container {
+    max-width: 1200px;
+}
 
-        .hero h1 span {
-            color: var(--primary);
-        }
+/* ==========================================
+   CAROUSEL
+========================================== */
 
-        .hero p {
-            color: var(--muted);
-            max-width: 480px;
-            line-height: 1.8;
-            margin: 20px 0 25px;
-        }
+#heroCarousel {
+    position: relative;
+    width: 100%;
+}
 
-        .hero-image {
-            width: 100%;
-            max-height: 320px;
-            object-fit: contain;
-        }
+#heroCarousel .carousel-inner {
+    border-radius: 28px;
+    overflow: hidden;
+}
+
+#heroCarousel .carousel-item {
+    height: auto;
+}
+
+/* ==========================================
+   HERO BANNER
+========================================== */
+
+.hero-banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    width: 100%;
+    min-height: 390px;
+    padding: 45px 45px;
+
+    overflow: hidden;
+    border-radius: 28px;
+}
+
+/* ==========================================
+   BACKGROUND SETIAP SLIDE
+========================================== */
+
+.hero-green {
+    background:
+        radial-gradient(
+            circle at 85% 10%,
+            rgba(0, 255, 150, 0.20),
+            transparent 40%
+        ),
+        linear-gradient(120deg, #064e36, #078b5a);
+    color: #ffffff;
+}
+
+.hero-dark {
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(0, 255, 160, 0.15),
+            transparent 40%
+        ),
+        linear-gradient(120deg, #142e27, #087a54);
+    color: #ffffff;
+}
+
+.hero-orange {
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(255, 190, 80, 0.20),
+            transparent 40%
+        ),
+        linear-gradient(120deg, #63320e, #d97706);
+    color: #ffffff;
+}
+
+.hero-blue {
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(80, 180, 255, 0.20),
+            transparent 40%
+        ),
+        linear-gradient(120deg, #102d55, #1768a5);
+    color: #ffffff;
+}
+
+/* ==========================================
+   HERO CONTENT
+========================================== */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    flex: 1 1 55%;
+    width: 55%;
+    max-width: 620px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 10px 18px;
+    margin-bottom: 25px;
+
+    background: #a5ed75;
+    color: #173b25;
+
+    font-size: 13px;
+    font-weight: 800;
+    border-radius: 50px;
+}
+
+.hero-content h1 {
+    margin: 0 0 20px;
+
+    color: #ffffff;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 850;
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+}
+
+.hero-content h1 span {
+    color: #a5ed75;
+}
+
+.hero-content p {
+    max-width: 600px;
+    margin: 0 0 27px;
+
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* ==========================================
+   HERO BUTTONS
+========================================== */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px 22px;
+
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+
+    border-radius: 14px;
+    transition: all 0.25s ease;
+}
+
+.hero-btn:hover {
+    transform: translateY(-3px);
+}
+
+.hero-btn-white {
+    background: #a5ed75;
+    color: #173b25;
+}
+
+.hero-btn-white:hover {
+    background: #b9f793;
+    color: #173b25;
+}
+
+.hero-btn-outline {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.hero-btn-outline:hover {
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+}
+
+.hero-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px 15px;
+
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: all 0.2s ease;
+}
+
+.hero-link:hover {
+    color: #a5ed75;
+}
+
+/* ==========================================
+   HERO IMAGE / VISUAL
+========================================== */
+
+.hero-visual {
+    position: relative;
+    z-index: 1;
+
+    flex: 0 0 40%;
+    width: 40%;
+    max-width: 440px;
+}
+
+.hero-visual img {
+    display: block;
+
+    width: 100%;
+    height: 280px;
+
+    object-fit: cover;
+
+    border: 7px solid rgba(255, 255, 255, 0.2);
+    border-radius: 28px;
+
+    transform: rotate(2deg);
+}
+
+/* ==========================================
+   FLOATING CARD
+========================================== */
+
+.floating-card {
+    position: absolute;
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 15px 18px;
+
+    background: #ffffff;
+    color: #173b25;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.floating-card i {
+    font-size: 20px;
+    color: #159b66;
+}
+
+.floating-top {
+    top: 8%;
+    right: -8%;
+}
+
+.floating-bottom {
+    bottom: 8%;
+    left: -12%;
+}
+
+/* ==========================================
+   HERO NUMBER
+========================================== */
+
+.hero-number {
+    position: absolute;
+    right: 35px;
+    bottom: 25px;
+
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+/* ==========================================
+   CAROUSEL INDICATORS
+========================================== */
+
+.hero-indicators {
+    position: absolute;
+    z-index: 5;
+
+    left: 45px;
+    bottom: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    margin: 0;
+}
+
+.hero-indicators button {
+    width: 11px;
+    height: 11px;
+
+    padding: 0;
+    margin: 0;
+
+    background: rgba(255, 255, 255, 0.45);
+    border: 0;
+    border-radius: 50%;
+
+    opacity: 1;
+    transition: all 0.25s ease;
+}
+
+.hero-indicators button.active {
+    width: 42px;
+    background: #a5ed75;
+    border-radius: 20px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        margin-top: 18px;
+    }
+
+    .hero-banner {
+        min-height: 340px;
+        padding: 35px 28px;
+        gap: 20px;
+    }
+
+    .hero-content {
+        flex: 1 1 55%;
+        width: 55%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-visual {
+        flex: 0 0 38%;
+        width: 38%;
+    }
+
+    .hero-visual img {
+        height: 230px;
+    }
+
+    .floating-card {
+        padding: 11px 13px;
+        font-size: 12px;
+    }
+
+    .hero-indicators {
+        left: 28px;
+        bottom: 20px;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+   TANPA GAMBAR DAN TANPA SPACE KOSONG
+========================================== */
+
+@media (max-width: 768px) {
+
+    /* Wrapper */
+    .hero-section {
+        margin: 14px auto 22px;
+        padding: 0;
+    }
+
+    .hero-section .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    /* Carousel */
+    #heroCarousel {
+        height: auto !important;
+    }
+
+    #heroCarousel .carousel-inner {
+        height: auto !important;
+        border-radius: 20px;
+    }
+
+    #heroCarousel .carousel-item {
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    /* Hilangkan seluruh gambar dan visual */
+    .hero-visual,
+    .hero-visual img,
+    .floating-card,
+    .hero-number,
+    .hero-decoration {
+        display: none !important;
+    }
+
+    /* Banner */
+    .hero-banner {
+        display: block !important;
+
+        width: 100%;
+        height: auto !important;
+        min-height: 0 !important;
+
+        padding: 24px 18px !important;
+        margin: 0;
+
+        border-radius: 20px;
+    }
+
+    /* Konten */
+    .hero-content {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* Badge */
+    .hero-badge {
+        padding: 8px 13px;
+        margin-bottom: 15px;
+
+        font-size: 11px;
+    }
+
+    /* Judul */
+    .hero-content h1 {
+        margin-bottom: 13px !important;
+
+        font-size: 29px !important;
+        line-height: 1.15 !important;
+        letter-spacing: -0.8px;
+    }
+
+    /* Deskripsi */
+    .hero-content p {
+        max-width: 100%;
+
+        margin-bottom: 17px !important;
+
+        font-size: 13px !important;
+        line-height: 1.55 !important;
+    }
+
+    /* Tombol */
+    .hero-actions {
+        display: flex !important;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+
+        gap: 8px;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .hero-btn {
+        padding: 11px 14px;
+        font-size: 12px;
+        border-radius: 11px;
+    }
+
+    .hero-link {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+
+    /* Indikator berada setelah banner */
+    .hero-indicators {
+        position: static !important;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        margin: 13px 0 0 !important;
+        padding: 0 !important;
+
+        gap: 8px;
+    }
+
+    .hero-indicators button {
+        width: 8px;
+        height: 8px;
+    }
+
+    .hero-indicators button.active {
+        width: 28px;
+    }
+
+    /* Hilangkan min-height dan tinggi warisan */
+    #heroCarousel,
+    #heroCarousel .carousel-inner,
+    #heroCarousel .carousel-item,
+    .hero-banner,
+    .hero-content {
+        min-height: 0 !important;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+    .hero-banner {
+        padding: 21px 15px !important;
+        border-radius: 17px;
+    }
+
+    .hero-content h1 {
+        font-size: 26px !important;
+    }
+
+    .hero-content p {
+        font-size: 12px !important;
+    }
+
+    .hero-btn {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .hero-link {
+        font-size: 12px;
+    }
+}
 
         /* TRANSACTION SEARCH */
         .transaction-box {
@@ -938,4 +1472,116 @@
                 font-size: 13px;
             }
         }
-  
+
+        /* DARK MODE PERMANENT */
+        body {
+            background: #111827;
+            color: #f3f4f6;
+            padding-bottom: 100px;
+        }
+
+        /* TOP NAVBAR */
+        .top-navbar {
+            background: #111827;
+            min-height: 65px;
+            padding: 10px 18px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .top-navbar .navbar-brand {
+            display: flex;
+            align-items: center;
+        }
+
+        /* BOTTOM NAVIGATION - COMPACT */
+.bottom-navigation {
+    position: fixed;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: calc(100% - 32px);
+    max-width: 480px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    background: #1f2937;
+    padding: 5px 4px;
+
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 18px;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+}
+
+/* ITEM NAVIGASI */
+.bottom-nav-item {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 3px;
+
+    text-decoration: none;
+    color: #9ca3af;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    padding: 7px 2px;
+    border-radius: 13px;
+
+    transition: all 0.2s ease;
+}
+
+/* IKON */
+.bottom-nav-item i {
+    font-size: 19px;
+}
+
+/* MENU AKTIF */
+.bottom-nav-item.active {
+    background: #37305f;
+    color: #a99aff;
+}
+
+/* HOVER */
+.bottom-nav-item:hover {
+    color: #a99aff;
+}
+
+/* SAFE AREA */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+    .bottom-navigation {
+        bottom: calc(8px + env(safe-area-inset-bottom));
+    }
+}
+
+/* RUANG BAWAH KONTEN */
+body {
+    padding-bottom: 75px;
+}
+
+/* HP KECIL */
+@media (max-width: 380px) {
+    .bottom-navigation {
+        width: calc(100% - 24px);
+        padding: 4px 3px;
+    }
+
+    .bottom-nav-item {
+        font-size: 9px;
+        padding: 6px 1px;
+        gap: 2px;
+    }
+
+    .bottom-nav-item i {
+        font-size: 17px;
+    }
+}

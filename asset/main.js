@@ -97,59 +97,7 @@ filterProducts();
 
 const themeToggle = document.getElementById('themeToggle');
 const themeIcon = document.getElementById('themeIcon');
-const websiteLogo = document.getElementById('websiteLogo');
 
-// Fungsi mengatur tema
-function setTheme(theme) {
 
-    const isDark = theme === 'dark';
-
-    // Terapkan class tema
-    document.body.classList.toggle('dark-mode', isDark);
-
-    // Ganti logo
-    if (websiteLogo) {
-        websiteLogo.src = isDark
-            ? '/images/dagukuputih.png'
-            : '/images/dagukuhitam.png';
-    }
-
-    // Ganti icon
-    if (themeIcon) {
-        themeIcon.className = isDark
-            ? 'bi bi-sun-fill'
-            : 'bi bi-moon-stars-fill';
-    }
-
-    // Aksesibilitas tombol
-    if (themeToggle) {
-        themeToggle.setAttribute(
-            'aria-label',
-            isDark ? 'Aktifkan light mode' : 'Aktifkan dark mode'
-        );
-    }
-
-    // Simpan preferensi tema
-    localStorage.setItem('digistore-theme', theme);
-}
-
-// Ambil tema tersimpan
-const savedTheme = localStorage.getItem('digistore-theme');
-
-// Terapkan tema awal
-setTheme(savedTheme || 'light');
-
-// Event tombol Dark Mode
-if (themeToggle) {
-
-    themeToggle.addEventListener('click', function() {
-
-        const isDark = document.body.classList.contains('dark-mode');
-
-        setTheme(isDark ? 'light' : 'dark');
-
-    });
-
-}
 
 
