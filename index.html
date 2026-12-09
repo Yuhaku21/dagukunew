@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Store - Gaming & Digital Services</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="asset/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg sticky-top" id="mainNavbar">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                DAGUKU<span>STORE.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kategori">Kategori</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produk">Produk</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kontak">Hubungi Kami</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+
+                    <!-- DARK MODE -->
+                    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Aktifkan dark mode">
+                        <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+                    </button>
+
+                    <a href="cek-transaksi.html" class="btn-main">
+                        <i class="bi bi-receipt me-1"></i>
+                        Cek Transaksi
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- HERO -->
+
+    <!-- HERO CAROUSEL -->
+    <section class="hero-section">
+        <div class="container">
+
+            <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5500">
+
+                <div class="carousel-inner">
+
+                    <!-- SLIDE 1 -->
+                    <div class="carousel-item active">
+
+                        <div class="hero-banner hero-green">
+
+                            <div class="hero-content">
+
+                                <span class="hero-badge">
+                                    <i class="bi bi-patch-check-fill me-1"></i>
+                                    BELANJA LEBIH TENANG
+                                </span>
+
+                                <h1>
+                                    Gaming lebih mudah,
+                                    <span>semua ada di sini.</span>
+                                </h1>
+
+                                <p>
+                                    Temukan berbagai kebutuhan gaming dan digital
+                                    mulai dari jasa joki, item game hingga cloud phone
+                                    dalam satu platform.
+                                </p>
+
+                                <div class="hero-actions">
+                                    <a href="#produk" class="hero-btn hero-btn-white">
+                                        Jelajahi Produk
+                                        <i class="bi bi-arrow-right ms-2"></i>
+                                    </a>
+
+                                    <a href="#kategori" class="hero-link">
+                                        Lihat Kategori
+                                        <i class="bi bi-chevron-right"></i>
+                                    </a>
+                                </div>
+
+                            </div>
+
+                            <div class="hero-visual">
+
+                                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900"
+                                    alt="Gaming Experience">
+
+                                <div class="floating-card floating-top">
+                                    <i class="bi bi-controller"></i>
+                                    Gaming Services
+                                </div>
+
+                                <div class="floating-card floating-bottom">
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    Digital Marketplace
+                                </div>
+
+                            </div>
+
+                            <div class="hero-decoration decoration-one"></div>
+                            <div class="hero-decoration decoration-two"></div>
+
+                            <div class="hero-number">01 / 04</div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SLIDE 2 -->
+                    <div class="carousel-item">
+
+                        <div class="hero-banner hero-dark">
+
+                            <div class="hero-content">
+
+                                <span class="hero-badge">
+                                    <i class="bi bi-megaphone-fill me-1"></i>
+                                    UPDATE & PROMO
+                                </span>
+
+                                <h1>
+                                    Jangan sampai
+                                    <span>ketinggalan promo.</span>
+                                </h1>
+
+                                <p>
+                                    Dapatkan informasi produk terbaru, promo menarik,
+                                    restock dan berbagai penawaran spesial
+                                    melalui komunitas kami.
+                                </p>
+
+                                <div class="hero-actions">
+
+                                    <a href="https://wa.me/628XXXXXXXXXX" class="hero-btn hero-btn-white">
+                                        <i class="bi bi-whatsapp me-2"></i>
+                                        Gabung WhatsApp
+                                    </a>
+
+                                    <a href="https://discord.gg/XXXXXXXX" class="hero-btn hero-btn-outline">
+                                        <i class="bi bi-discord me-2"></i>
+                                        Gabung Discord
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <div class="hero-visual">
+
+                                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900"
+                                    alt="Gaming Community">
+
+                                <div class="floating-card floating-top">
+                                    <i class="bi bi-chat-dots-fill"></i>
+                                    Community
+                                </div>
+
+                                <div class="floating-card floating-bottom">
+                                    <i class="bi bi-stars"></i>
+                                    Special Offers
+                                </div>
+
+                            </div>
+
+                            <div class="hero-number">02 / 04</div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SLIDE 3 -->
+                    <div class="carousel-item">
+
+                        <div class="hero-banner hero-orange">
+
+                            <div class="hero-content">
+
+                                <span class="hero-badge">
+                                    <i class="bi bi-trophy-fill me-1"></i>
+                                    LEVEL UP YOUR GAME
+                                </span>
+
+                                <h1>
+                                    Push rank tanpa
+                                    <span>harus repot.</span>
+                                </h1>
+
+                                <p>
+                                    Tingkatkan rank game favoritmu dengan pilihan
+                                    layanan joki Mobile Legends, PUBG Mobile,
+                                    Free Fire dan game lainnya.
+                                </p>
+
+                                <div class="hero-actions">
+
+                                    <a href="detail/joki-mlbb.html" class="hero-btn hero-btn-white">
+                                        Lihat Jasa Joki
+                                        <i class="bi bi-arrow-right ms-2"></i>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <div class="hero-visual">
+
+                                <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=900"
+                                    alt="Gaming Setup">
+
+                                <div class="floating-card floating-top">
+                                    <i class="bi bi-controller"></i>
+                                    Pro Gaming
+                                </div>
+
+                                <div class="floating-card floating-bottom">
+                                    <i class="bi bi-lightning-charge-fill"></i>
+                                    Push Your Rank
+                                </div>
+
+                            </div>
+
+                            <div class="hero-number">03 / 04</div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SLIDE 4 -->
+                    <div class="carousel-item">
+
+                        <div class="hero-banner hero-blue">
+
+                            <div class="hero-content">
+
+                                <span class="hero-badge">
+                                    <i class="bi bi-cloud-check-fill me-1"></i>
+                                    CLOUD TECHNOLOGY
+                                </span>
+
+                                <h1>
+                                    Smartphone virtual,
+                                    <span>akses tanpa batas.</span>
+                                </h1>
+
+                                <p>
+                                    Nikmati layanan cloud phone dari berbagai
+                                    penyedia seperti Abah Phone, VSPhone,
+                                    dan VMOS Cloud.
+                                </p>
+
+                                <div class="hero-actions">
+
+                                    <a href="#produk" class="hero-btn hero-btn-white">
+                                        Jelajahi Cloud Phone
+                                        <i class="bi bi-arrow-right ms-2"></i>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <div class="hero-visual">
+
+                                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900"
+                                    alt="Cloud Technology">
+
+                                <div class="floating-card floating-top">
+                                    <i class="bi bi-cloud-fill"></i>
+                                    Cloud Service
+                                </div>
+
+                                <div class="floating-card floating-bottom">
+                                    <i class="bi bi-phone-fill"></i>
+                                    Virtual Android
+                                </div>
+
+                            </div>
+
+                            <div class="hero-number">04 / 04</div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CAROUSEL INDICATORS -->
+                <div class="hero-indicators">
+
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+
+                    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"
+                        aria-label="Slide 4"></button>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TRANSACTION SEARCH -->
+    <section class="transaction-section">
+        <div class="container">
+
+            <div class="transaction-wrapper">
+
+                <div class="transaction-info">
+                    <div class="transaction-icon">
+                        <i class="bi bi-receipt"></i>
+                    </div>
+
+                    <div>
+                        <h6 class="fw-bold mb-1">Cek Riwayat Transaksi</h6>
+                        <small>Masukkan ID transaksi untuk melacak pesanan.</small>
+                    </div>
+                </div>
+
+                <form class="transaction-input" id="transactionForm">
+
+                    <i class="bi bi-search"></i>
+
+                    <input type="text" id="transactionCode" placeholder="Masukkan ID transaksi..." required>
+
+                    <button class="btn-main" type="submit">
+                        Cari Transaksi
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- CATEGORY -->
+    <section class="category-section" id="kategori">
+        <div class="container">
+
+            <h5 class="fw-bold mb-3">Kategori Produk</h5>
+
+            <div class="category-scroll">
+
+                <button class="category-btn active" data-filter="all">
+                    <span class="category-icon"><i class="bi bi-stars"></i></span>
+                    Semua
+                    <span class="count" id="count-all">0</span>
+                </button>
+
+                <button class="category-btn" data-filter="joki">
+                    <span class="category-icon"><i class="bi bi-controller"></i></span>
+                    Jasa Joki
+                    <span class="count" id="count-joki">0</span>
+                </button>
+
+                <button class="category-btn" data-filter="item">
+                    <span class="category-icon"><i class="bi bi-gem"></i></span>
+                    Item Game
+                    <span class="count" id="count-item">0</span>
+                </button>
+
+                <button class="category-btn" data-filter="cloud">
+                    <span class="category-icon"><i class="bi bi-cloud"></i></span>
+                    Cloud Phone
+                    <span class="count" id="count-cloud">0</span>
+                </button>
+
+                <button class="category-btn" data-filter="digital">
+                    <span class="category-icon"><i class="bi bi-grid"></i></span>
+                    Digital
+                    <span class="count" id="count-digital">0</span>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section class="product-section" id="produk">
+        <div class="container">
+
+            <div class="mb-4">
+                <h4 class="section-title mb-1">Produk & Layanan</h4>
+                <p class="section-subtitle">
+                    Pilih produk sesuai kebutuhanmu.
+                </p>
+            </div>
+
+            <div class="row g-3" id="productContainer">
+
+                <!-- JOKI MLBB -->
+                <div class="col-6 col-md-4 col-lg-3 product-item" data-category="joki">
+
+                    <a href="detail/joki-mlbb" class="product-card">
+
+                        <img src="https://placehold.co/400x250/eaf8ee/15803d?text=Joki+MLBB" class="product-image"
+                            alt="Joki MLBB">
+
+                        <div class="product-body">
+                            <span class="product-category">Jasa Joki</span>
+                            <h6 class="product-title">Joki Mobile Legends</h6>
+                            <p class="product-desc">Jasa push rank dan peningkatan bintang.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">Mulai Rp5.000</span>
+                                <span class="product-action">
+                                    <i class="bi bi-arrow-right"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- JOKI PUBG -->
+                <div class="col-6 col-md-4 col-lg-3 product-item" data-category="joki">
+
+                    <a href="detail/joki-pubg.html" class="product-card">
+
+                        <img src="https://placehold.co/400x250/edf2e9/597d35?text=Joki+PUBG" class="product-image"
+                            alt="Joki PUBG">
+
+                        <div class="product-body">
+                            <span class="product-category">Jasa Joki</span>
+                            <h6 class="product-title">Joki PUBG Mobile</h6>
+                            <p class="product-desc">Jasa push rank PUBG Mobile.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">Mulai Rp10.000</span>
+                                <span class="product-action"><i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- JOKI FREE FIRE -->
+                <div class="col-6 col-md-4 col-lg-3 product-item" data-category="joki">
+
+                    <a href="detail/joki-ff.html" class="product-card">
+
+                        <img src="https://placehold.co/400x250/fff3e8/d17b30?text=Joki+Free+Fire" class="product-image"
+                            alt="Joki FF">
+
+                        <div class="product-body">
+                            <span class="product-category">Jasa Joki</span>
+                            <h6 class="product-title">Joki Free Fire</h6>
+                            <p class="product-desc">Jasa push rank Free Fire.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">Mulai Rp5.000</span>
+                                <span class="product-action"><i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- ITEM MLBB -->
+                <div class="col-6 col-md-4 col-lg-3 product-item" data-category="item">
+
+                    <a href="detail/diamond-mlbb.html" class="product-card">
+
+                        <img src="https://placehold.co/400x250/eaf3ff/3978be?text=Diamond+MLBB" class="product-image"
+                            alt="Diamond MLBB">
+
+                        <div class="product-body">
+                            <span class="product-category">Item Game</span>
+                            <h6 class="product-title">Diamond Mobile Legends</h6>
+                            <p class="product-desc">Top up diamond berbagai nominal.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">Mulai Rp5.000</span>
+                                <span class="product-action"><i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- ITEM PUBG -->
+                <div class="col-6 col-md-4 col-lg-3 product-item" data-category="item">
+
+                    <a href="detail/uc-pubg.html" class="product-card">
+
+                        <img src="https://placehold.co/400x250/f6f0e4/b18b39?text=UC+PUBG" class="product-image"
+                            alt="UC PUBG">
+
+                        <div class="product-body">
+                            <span class="product-category">Item Game</span>
+                            <h6 class="product-title">UC PUBG Mobile</h6>
+                            <p class="product-desc">Top up UC PUBG berbagai nominal.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">Mulai Rp15.000</span>
+                                <span class="product-action"><i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- ITEM FF -->
+                <div class="col-6 col-md-4 col-lg-3 product-item" data-category="item">
+
+                    <a href="detail/diamond-ff.html" class="product-card">
+
+                        <img src="https://placehold.co/400x250/fff0e9/d77a35?text=Diamond+FF" class="product-image"
+                            alt="Diamond FF">
+
+                        <div class="product-body">
+                            <span class="product-category">Item Game</span>
+                            <h6 class="product-title">Diamond Free Fire</h6>
+                            <p class="product-desc">Top up diamond Free Fire.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">Mulai Rp5.000</span>
+                                <span class="product-action"><i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- CLOUD ABAH PHONE -->
+                <div class="col-6 col-md-4 col-lg-3 product-item" data-category="cloud">
+
+                    <a href="detail/abah-phone.html" class="product-card">
+
+                        <img src="https://placehold.co/400x250/eaf8ee/15803d?text=Abah+Phone" class="product-image"
+                            alt="Abah Phone">
+
+                        <div class="product-body">
+                            <span class="product-category">Cloud Phone</span>
+                            <h6 class="product-title">Abah Phone</h6>
+                            <p class="product-desc">Layanan cloud phone virtual.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">Lihat Harga</span>
+                                <span class="product-action"><i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- CLOUD VS PHONE -->
+                <div class="col-6 col-md-4 col-lg-3 product-item" data-category="cloud">
+
+                    <a href="detail/vsphone.html" class="product-card">
+
+                        <img src="https://placehold.co/400x250/eaf3ff/3978be?text=VSPhone" class="product-image"
+                            alt="VSPhone">
+
+                        <div class="product-body">
+                            <span class="product-category">Cloud Phone</span>
+                            <h6 class="product-title">VSPhone</h6>
+                            <p class="product-desc">Cloud Android virtual phone.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">Lihat Harga</span>
+                                <span class="product-action"><i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- CLOUD VMOS -->
+                <div class="col-6 col-md-4 col-lg-3 product-item" data-category="cloud">
+
+                    <a href="detail/vmos-cloud.html" class="product-card">
+
+                        <img src="https://placehold.co/400x250/f0edff/7655e8?text=VMOS+Cloud" class="product-image"
+                            alt="VMOS">
+
+                        <div class="product-body">
+                            <span class="product-category">Cloud Phone</span>
+                            <h6 class="product-title">VMOS Cloud</h6>
+                            <p class="product-desc">Layanan virtual Android.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">Lihat Harga</span>
+                                <span class="product-action"><i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- DIGITAL MICROSOFT -->
+                <div class="col-6 col-md-4 col-lg-3 product-item" data-category="digital">
+
+                    <a href="detail/microsoft.html" class="product-card">
+
+                        <img src="https://placehold.co/400x250/eaf3ff/3978be?text=Microsoft" class="product-image"
+                            alt="Microsoft">
+
+                        <div class="product-body">
+                            <span class="product-category">Digital</span>
+                            <h6 class="product-title">Microsoft</h6>
+                            <p class="product-desc">Produk dan layanan Microsoft.</p>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="product-price">Lihat Harga</span>
+                                <span class="product-action"><i class="bi bi-arrow-right"></i></span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="empty-state" id="emptyState">
+                <i class="bi bi-search fs-1"></i>
+                <h5 class="mt-3 fw-bold">Produk belum tersedia</h5>
+                <p>Coba pilih kategori lainnya.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="kontak">
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="fw-bold text-dark">DIGISTORE.</h5>
+                    <p class="mb-0">
+                        Solusi kebutuhan gaming dan digital kamu.
+                    </p>
+                </div>
+
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="me-3">
+                        <i class="bi bi-instagram"></i> Instagram
+                    </a>
+
+                    <a href="#">
+                        <i class="bi bi-whatsapp"></i> WhatsApp
+                    </a>
+
+                    <p class="mt-3 mb-0">
+                        © 2026 DigiStore. All Rights Reserved.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="asset/main.js"></script>
+
+</body>
+
+</html>
