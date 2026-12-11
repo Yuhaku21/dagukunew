@@ -5,7 +5,7 @@
   "rewrites": [
     {
       "source": "/joki-mlbb",
-      "destination": "/detailprodukJoki/joki-mlbb.html"
+      "destination": "/detailprodukjoki/joki-mlbb.html"
     }
   ]
 }
