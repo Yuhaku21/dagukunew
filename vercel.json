@@ -1,11 +1,11 @@
-
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
     {
       "source": "/joki-mlbb",
-      "destination": "/detailprodukjoki/joki-mlbb.html"
+      "destination": "/detailprodukjoki/joki-mlbb"
     }
   ]
 }
